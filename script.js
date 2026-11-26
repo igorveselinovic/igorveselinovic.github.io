@@ -35,6 +35,9 @@ const TECHS = {
   sql: {
     color: '#93C572'
   },
+  superset: {
+    color: '#20A7C9'
+  },
   terraform: {
     color: '#5C4EE5'
   }

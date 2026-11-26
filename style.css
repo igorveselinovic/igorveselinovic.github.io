@@ -324,6 +324,10 @@ a {
   color: #93C572;
 }
 
+.button.superset {
+  color: #20A7C9
+}
+
 .button.terraform {
   color: #5C4EE5;
 }
