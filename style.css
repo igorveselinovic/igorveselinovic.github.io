@@ -95,6 +95,7 @@ a {
 
 .professional_summary_text {
   margin: 10px;
+  max-width: 400px;
 }
 
 .experience_block {
