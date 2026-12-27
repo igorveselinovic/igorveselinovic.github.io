@@ -277,6 +277,10 @@ a {
   white-space: nowrap;
 }
 
+.button.airflow {
+  color: #04D659;
+}
+
 .button.aws {
   color: #F7A80D;
 }

@@ -1,4 +1,7 @@
 const TECHS = {
+  airflow: {
+    color: '#04D659'
+  },
   aws: {
     color: '#F7A80D'
   },
